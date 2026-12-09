@@ -1,0 +1,19 @@
+{% with app=request.resolver_match.app_name %}
+{% if app == 'user_panel' %}
+  <a href="#">Closet</a>
+  <a href="#">Orders</a>
+  <a href="#">Profile</a>
+{% elif app == 'staff_panel' %}
+  <a href="#">Tasks</a>
+  <a href="#">Orders</a>
+  <a href="#">Inventory</a>
+{% elif app == 'web_admin' %}
+  <a href="#">Users</a>
+  <a href="#">Staff</a>
+  <a href="#">Settings</a>
+{% else %}
+  <a href="{% url 'public_website:home' %}#designers">Designers</a>
+  <a href="{% url 'public_website:home' %}#drops">New drops</a>
+  <a href="{% url 'public_website:home' %}#reviews">Reviews</a>
+{% endif %}
+{% endwith %}

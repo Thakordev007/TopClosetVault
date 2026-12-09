@@ -1,0 +1,47 @@
+{% load static %}
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="{% url 'public_website:home' %}" class="footer-logo" aria-label="{{ BRAND_NAME }} home">
+        <img src="{% static 'shared_ui/logo/logo-horizontal-light.svg' %}" alt="{{ BRAND_NAME }}">
+      </a>
+      <p class="footer-about">Certified pre-loved luxury. Every piece is authenticated, graded and delivered in sealed vault packaging.</p>
+      <a href="tel:{{ CONCIERGE_PHONE_LINK }}" class="footer-phone">UK concierge {{ CONCIERGE_PHONE }}</a>
+    </div>
+
+    <nav class="footer-col" aria-label="Shop">
+      <h2>Shop</h2>
+      <ul>
+        <li><a href="{% url 'public_website:home' %}#drops">New drops</a></li>
+        <li><a href="#">Chanel</a></li>
+        <li><a href="#">Louis Vuitton</a></li>
+        <li><a href="#">Hermès</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer-col" aria-label="Customer care">
+      <h2>Customer care</h2>
+      <ul>
+        <li><a href="#">How we authenticate</a></li>
+        <li><a href="#">Delivery</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Contact the concierge</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer-col" aria-label="Account">
+      <h2>Account</h2>
+      <ul>
+        <li><a href="{% url 'user_panel:index' %}">My account</a></li>
+        <li><a href="{% url 'staff_panel:index' %}">Staff sign in</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom__inner">
+      <span>&copy; {% now "Y" %} {{ BRAND_NAME }}. All rights reserved.</span>
+      <span class="footer-legal"><a href="#">Privacy</a><a href="#">Terms</a></span>
+    </div>
+  </div>
+</footer>
