@@ -1,130 +1,246 @@
+
 {% extends 'shared/base.html' %}
-{% block title %}Certified Pre-Loved Luxury{% endblock %}
+{% load static %}
+
+{% block title %}Luxury Pre-Loved Collection{% endblock %}
 
 {% block content %}
-<!-- Hero -->
-<section class="hero">
-  <div class="container hero__inner">
-    <div>
-      <h1>Certified <em>Pre-Loved</em> Luxury</h1>
-      <p class="hero__lead">Every piece is authenticated by our specialists, cleaned and photographed before it reaches you.</p>
-      <div class="hero__actions">
-        <a href="#drops" class="btn btn-gold">Shop new drops</a>
-        <a href="tel:{{ CONCIERGE_PHONE_LINK }}" class="btn btn-outline-light">Speak to a concierge</a>
-      </div>
+
+<!-- HERO SECTION -->
+<section class="luxury-hero">
+    <div class="luxury-hero__overlay"></div>
+    <div class="container luxury-hero__content">
+        <span class="eyebrow">THE ART OF TIMELESS LUXURY</span>
+        <h1>Luxury That<br><em>Lives Forever.</em></h1>
+        <p>
+            Discover an exclusive collection of authenticated
+            pre-loved designer bags and timeless fashion pieces.
+        </p>
+        <div class="hero-buttons">
+            <a href="#collection" class="btn btn-gold">Explore Collection</a>
+            <a href="#about" class="hero-secondary">Discover Our Story ↗</a>
+        </div>
+        <div class="hero-note">
+            <span>✦</span> AUTHENTICATED · CURATED · TIMELESS
+        </div>
     </div>
-    <div class="cert-card">
-      <p class="cert-card__title">Our certification</p>
-      <ul class="cert-list">
-        <li><span class="tick">&#10003;</span> Authenticity checked by experts</li>
-        <li><span class="tick">&#10003;</span> Condition graded and disclosed</li>
-        <li><span class="tick">&#10003;</span> Delivered in sealed vault packaging</li>
-      </ul>
-    </div>
-  </div>
 </section>
 
-<!-- Designer pills -->
-<section id="designers" class="designers">
-  <div class="container designers__inner">
-    <h2 class="designers__title">Shop by designer</h2>
-    <a href="#" class="pill">Chanel</a>
-    <a href="#" class="pill">Louis Vuitton</a>
-    <a href="#" class="pill">Hermès</a>
-  </div>
+<!-- TRUST FEATURES -->
+<section class="trust-strip">
+    <div class="container trust-grid">
+        <div class="trust-item">
+            <span>✧</span>
+            <div><strong>100% Authentic</strong><small>Expert verification</small></div>
+        </div>
+        <div class="trust-item">
+            <span>◇</span>
+            <div><strong>Curated Luxury</strong><small>Handpicked collections</small></div>
+        </div>
+        <div class="trust-item">
+            <span>♧</span>
+            <div><strong>Sustainable Style</strong><small>Luxury, responsibly</small></div>
+        </div>
+        <div class="trust-item">
+            <span>♡</span>
+            <div><strong>Personal Concierge</strong><small>Here to help you</small></div>
+        </div>
+    </div>
 </section>
 
-<!-- Curated drops -->
-<section id="drops" class="section">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <h2 class="section-title">Curated drops</h2>
-        <p class="section-sub">A small edit of pieces added this week. Once they sell, they are gone.</p>
-      </div>
-      <a href="#" class="link-gold">View all drops</a>
-    </div>
+<!-- DESIGNER COLLECTION -->
+<section class="section designer-section" id="designers">
+    <div class="container">
+        <div class="center-heading">
+            <span class="eyebrow dark-eyebrow">THE ICONIC HOUSES</span>
+            <h2 class="section-title">Explore By Designer</h2>
+            <p>Discover timeless pieces from the world's most iconic fashion houses.</p>
+        </div>
 
-    <div class="drops-grid">
-      <!-- Replace the gradient block with an <img> when product photos are ready -->
-      <a href="#" class="product">
-        <div class="product__img grad-1"></div>
-        <p class="product__name">Classic flap bag</p>
-        <p class="product__meta">Chanel &middot; Excellent condition</p>
-        <p class="product__price">&pound;0,000</p>
-      </a>
-      <a href="#" class="product">
-        <div class="product__img grad-2"></div>
-        <p class="product__name">Monogram tote</p>
-        <p class="product__meta">Louis Vuitton &middot; Very good condition</p>
-        <p class="product__price">&pound;0,000</p>
-      </a>
-      <a href="#" class="product">
-        <div class="product__img grad-3"></div>
-        <p class="product__name">Leather carré scarf</p>
-        <p class="product__meta">Hermès &middot; Like new</p>
-        <p class="product__price">&pound;000</p>
-      </a>
-      <a href="#" class="product">
-        <div class="product__img grad-4"></div>
-        <p class="product__name">Quilted shoulder bag</p>
-        <p class="product__meta">Chanel &middot; Good condition</p>
-        <p class="product__price">&pound;0,000</p>
-      </a>
+        <div class="designer-grid">
+            <a href="#collection" class="designer-card">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700&q=85"
+                     alt="Luxury designer handbag">
+                <div class="designer-overlay">
+                    <h3>Chanel</h3>
+                    <span>Discover Collection ↗</span>
+                </div>
+            </a>
+
+            <a href="#collection" class="designer-card">
+                <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700&q=85"
+                     alt="Luxury leather handbag">
+                <div class="designer-overlay">
+                    <h3>Louis Vuitton</h3>
+                    <span>Discover Collection ↗</span>
+                </div>
+            </a>
+
+            <a href="#collection" class="designer-card">
+                <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=700&q=85"
+                     alt="Premium fashion handbag">
+                <div class="designer-overlay">
+                    <h3>Hermès</h3>
+                    <span>Discover Collection ↗</span>
+                </div>
+            </a>
+        </div>
     </div>
-  </div>
 </section>
 
-<!-- Reviews carousel -->
-<section id="reviews" class="section reviews">
-  <div class="container">
-    <div class="section-head">
-      <h2 class="section-title">What our customers say</h2>
-      <div class="carousel-controls">
-        <button id="prev" type="button" class="carousel-btn" aria-label="Previous review">&larr;</button>
-        <button id="next" type="button" class="carousel-btn" aria-label="Next review">&rarr;</button>
-      </div>
-    </div>
+<!-- FEATURED COLLECTION -->
+<section class="section collection-section" id="collection">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <span class="eyebrow dark-eyebrow">HANDPICKED FOR YOU</span>
+                <h2 class="section-title">The Latest Edit</h2>
+                <p class="section-sub">
+                    Exceptional pieces. Timeless elegance. Limited availability.
+                </p>
+            </div>
+            <a href="#designers" class="link-gold">Explore More ↗</a>
+        </div>
 
-    <div id="carousel" class="carousel" tabindex="0" aria-label="Customer reviews">
-      <!-- Placeholder reviews: replace with real customer quotes -->
-      <figure class="review">
-        <div class="review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <blockquote class="review__text">The bag arrived exactly as described, with a clear condition report. Lovely packaging too.</blockquote>
-        <figcaption class="review__author">Customer name, London</figcaption>
-      </figure>
-      <figure class="review">
-        <div class="review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <blockquote class="review__text">The concierge helped me pick between two pieces and answered every question on the phone.</blockquote>
-        <figcaption class="review__author">Customer name, Manchester</figcaption>
-      </figure>
-      <figure class="review">
-        <div class="review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <blockquote class="review__text">I wanted proof of authenticity before buying, and the certificate answered it.</blockquote>
-        <figcaption class="review__author">Customer name, Edinburgh</figcaption>
-      </figure>
-      <figure class="review">
-        <div class="review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <blockquote class="review__text">Fast delivery and the scarf looked brand new. I will be back for the next drop.</blockquote>
-        <figcaption class="review__author">Customer name, Bristol</figcaption>
-      </figure>
+        <div class="drops-grid">
+
+            <article class="product">
+                <div class="product-image-wrap">
+                    <span class="product-tag">ICONIC</span>
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=650&q=85"
+                         alt="Classic luxury handbag">
+                    <span class="product-heart">♡</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">CHANEL</span>
+                    <h3>Classic Quilted Handbag</h3>
+                    <p>Excellent Condition</p>
+                    <span class="product-price">Explore Price</span>
+                </div>
+            </article>
+
+            <article class="product">
+                <div class="product-image-wrap">
+                    <span class="product-tag">CURATED</span>
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=650&q=85"
+                         alt="Designer leather tote">
+                    <span class="product-heart">♡</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">LOUIS VUITTON</span>
+                    <h3>Signature Leather Tote</h3>
+                    <p>Very Good Condition</p>
+                    <span class="product-price">Explore Price</span>
+                </div>
+            </article>
+
+            <article class="product">
+                <div class="product-image-wrap">
+                    <span class="product-tag">RARE FIND</span>
+                    <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=650&q=85"
+                         alt="Premium designer handbag">
+                    <span class="product-heart">♡</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">HERMÈS</span>
+                    <h3>Elegant Leather Collection</h3>
+                    <p>Like New</p>
+                    <span class="product-price">Explore Price</span>
+                </div>
+            </article>
+
+            <article class="product">
+                <div class="product-image-wrap">
+                    <span class="product-tag">TIMELESS</span>
+                    <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=650&q=85"
+                         alt="Elegant luxury fashion bag">
+                    <span class="product-heart">♡</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">DESIGNER EDIT</span>
+                    <h3>Everyday Luxury Bag</h3>
+                    <p>Excellent Condition</p>
+                    <span class="product-price">Explore Price</span>
+                </div>
+            </article>
+
+        </div>
     </div>
-  </div>
 </section>
-{% endblock %}
 
-{% block scripts %}
-<script>
-  // Reviews carousel: scroll one card per click
-  (function () {
-    var track = document.getElementById('carousel');
-    function step() { return track.firstElementChild.getBoundingClientRect().width + 24; }
-    document.getElementById('prev').addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
-    document.getElementById('next').addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
-    track.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowRight') track.scrollBy({ left: step(), behavior: 'smooth' });
-      if (e.key === 'ArrowLeft') track.scrollBy({ left: -step(), behavior: 'smooth' });
-    });
-  })();
-</script>
+<!-- BRAND STORY -->
+<section class="story-section" id="about">
+    <div class="container story-grid">
+        <div class="story-image">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900&q=85"
+                 alt="Luxury fashion collection">
+            <div class="story-image-label">
+                <span>THE VAULT</span>
+                <strong>Where luxury<br>finds a second life.</strong>
+            </div>
+        </div>
+
+        <div class="story-content">
+            <span class="eyebrow dark-eyebrow">OUR PHILOSOPHY</span>
+            <h2>More Than Fashion.<br><em>A Legacy Of Luxury.</em></h2>
+            <p>
+                At TopClosetVault, we believe true luxury never goes out
+                of style. Every piece deserves a story, and every
+                customer deserves confidence in their purchase.
+            </p>
+            <p>
+                Our curated approach brings together timeless design,
+                exceptional quality and responsible fashion.
+            </p>
+            <a href="#collection" class="btn btn-primary">Discover The Vault</a>
+        </div>
+    </div>
+</section>
+
+<!-- CUSTOMER REVIEWS -->
+<section class="section reviews" id="reviews">
+    <div class="container">
+        <div class="center-heading">
+            <span class="eyebrow dark-eyebrow">KIND WORDS</span>
+            <h2 class="section-title">The Luxury Experience</h2>
+            <p>What makes the experience special.</p>
+        </div>
+
+        <div class="review-grid">
+            <article class="review">
+                <div class="review__stars">★★★★★</div>
+                <blockquote>
+                    "Beautiful presentation and a wonderful shopping experience."
+                </blockquote>
+                <span class="review__author">Customer Review</span>
+            </article>
+
+            <article class="review">
+                <div class="review__stars">★★★★★</div>
+                <blockquote>
+                    "The attention to detail and curated collection are impressive."
+                </blockquote>
+                <span class="review__author">Customer Review</span>
+            </article>
+
+            <article class="review">
+                <div class="review__stars">★★★★★</div>
+                <blockquote>
+                    "A lovely way to discover timeless designer fashion."
+                </blockquote>
+                <span class="review__author">Customer Review</span>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+    <div class="container">
+        <span class="eyebrow">YOUR NEXT ICONIC PIECE AWAITS</span>
+        <h2>Find Something<br><em>Extraordinary.</em></h2>
+        <a href="#collection" class="btn btn-gold">Explore The Vault ↗</a>
+    </div>
+</section>
+
 {% endblock %}
